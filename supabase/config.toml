@@ -1,0 +1,19 @@
+project_id = "dkxnnmoadoxipmqrgujk"
+
+[functions.market-analysis]
+verify_jwt = false
+
+[functions.comet-search]
+verify_jwt = false
+
+[functions.finance-data]
+verify_jwt = false
+
+[functions.generate-quiz]
+verify_jwt = false
+
+[functions.generate-flashcards]
+verify_jwt = false
+
+[functions.compare-stocks]
+verify_jwt = false
